@@ -1,9 +1,9 @@
 {
   "https://example.com": {
     "monitorStart": "2026-11-01T08:52:57.050258+00:00",
-    "activeMs": 3267247601.332001,
+    "activeMs": 3316773408.8310013,
     "inactiveMs": 0,
-    "lastCheck": "2026-12-09T04:27:04.649472+00:00",
+    "lastCheck": "2026-12-09T18:12:30.456948+00:00",
     "redirectCount": 0,
     "checks": [
       {
@@ -1130,14 +1130,23 @@
         "redirected": false,
         "finalUrl": null,
         "redirectChain": []
+      },
+      {
+        "time": "2026-12-09T18:12:30.456948+00:00",
+        "status": 200,
+        "ok": true,
+        "responseTimeMs": 44,
+        "redirected": false,
+        "finalUrl": null,
+        "redirectChain": []
       }
     ]
   },
   "https://your-second-host.com": {
     "monitorStart": "2026-11-01T08:52:57.050258+00:00",
     "activeMs": 0,
-    "inactiveMs": 3267253935.3320017,
-    "lastCheck": "2026-12-09T04:27:04.649472+00:00",
+    "inactiveMs": 3316779787.3980017,
+    "lastCheck": "2026-12-09T18:12:30.456948+00:00",
     "redirectCount": 0,
     "checks": [
       {
@@ -2382,6 +2391,16 @@
       },
       {
         "time": "2026-12-09T04:27:04.649472+00:00",
+        "status": "error",
+        "ok": false,
+        "responseTimeMs": null,
+        "redirected": false,
+        "finalUrl": null,
+        "redirectChain": [],
+        "error": "HTTPSConnectionPool(host='your-second-host.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='your-second-host.com', port=443): Failed to resolve 'your-second-host.com' ([Errno -2] Name or service not known)\"))"
+      },
+      {
+        "time": "2026-12-09T18:12:30.456948+00:00",
         "status": "error",
         "ok": false,
         "responseTimeMs": null,
